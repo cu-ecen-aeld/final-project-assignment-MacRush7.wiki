@@ -1,5 +1,13 @@
 # Overview
-The purpose of this project is to make a remote security implementation for a plant monitoring and control system.
+
+This project is framed around the philosophy of providing a remote and secure operational execution for an Industrial Plant Monitoring and Control System. The project revolves around building a custom Linux Kernel with I/O modules that support interactions with the 
+
+**Please Note:**
+
+This project is essentially an extended version of the Project built in the ECEN 5783 Embedded Interface Design class by [Rushi James Macwan](https://github.com/cu-ecen-5013/final-project-assignment-MacRush7.git). To be specific, 
+
+this project 
+the  purpose of this project is to make a remote security implementation for a plant monitoring and control system.
 
 # Target Build System
 The target build system for this project will be Buildroot.
