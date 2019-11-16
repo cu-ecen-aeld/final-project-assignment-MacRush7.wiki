@@ -71,7 +71,8 @@ All these items have not been mentioned in class, but will be based off of previ
 
 # Source Code Organization
 
-The Buildroot Repository will be hosted at [TBD] ApplicationX code will be hosted in in a repository at [TBD].
+The Buildroot build system will be hosted at [Buildroot repository](https://github.com/cu-ecen-5013/final-project-assignment-sast7580).
+The relevant application sources will be hosted at [Source Application Repository](https://github.com/cu-ecen-5013/final-project-assignment-MacRush7).
 
 # Group Overview
 The project is separated between the two team members listed below.  The project organization and separation of tasks can be found in the schedule page.
