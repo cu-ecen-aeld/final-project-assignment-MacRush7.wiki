@@ -10,7 +10,7 @@ This project will consist of three basic domains:
 2. Industrial Plant Side Development (will be done in ECEN 5833)
 3. AWS Cloud Interface (will be done in ECEN 5783)
 
-The remote operator side development will showcase a secure way of allowing a remote operator to enter the virtual system to monitor the activities on the industrial plant side via robust and secure connections through the cloud interface. Under circumstances of limited connectivity, a secondary cellular interface will provide the appropriate communication between the two sides via simple messaging and e-mailing services. 
+The remote operator side is under the focus of the project development for this class. It will showcase a secure way of allowing a remote operator to enter the virtual system to monitor the activities on the industrial plant side via robust and secure connections through the cloud interface. Under circumstances of limited connectivity, a secondary cellular interface will provide the appropriate communication between the two sides via simple messaging and e-mailing services. 
 
 For more ECEN 5013 AESD specific technical details of the project, please refer to the below sections.
 
@@ -20,7 +20,19 @@ For more ECEN 5013 AESD specific technical details of the project, please refer 
 
 **AESD specific project technical details:**
 
-This project is framed around the philosophy of providing a remote and secure operational execution for an Industrial Plant Monitoring and Control System. The project revolves around building a custom Linux Kernel with I/O modules that support interactions with the 
+From the AESD specific implementation perspectives of the project, a major part of the effort will go into the design and development of a remote and secure operational execution for an Industrial Plant Monitoring and Control System. The project goals revolve around building a custom Linux Kernel with I/O modules (i.e. supported Linux device drivers) that will allow for interactions with the operator and the cloud interface.
+
+For the AESD scope of this project, the following activities will be performed (tentatively throughout the remainder of the semester):
+
+1. Linux kernel transfer to the hardware platform
+2. Design of a module for buzzer
+3. Design of a module for fingerprint sensor
+4. Design of a module for an RFID sensor
+5. Design of a module for a GSM Module
+6. Inclusion of a local MySQL database
+7. Bluetooth connectivity with a local node that will talk with the cloud interface (tentative)
+
+For a more detailed outline of the workflow this semester, please refer to our [Schedule Page](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/wiki/Final-Project-Assignment-Schedule-Page).
 
 **Please Note:**
 
