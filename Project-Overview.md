@@ -50,7 +50,7 @@ The hardware platform to be used in this project is _**Beagle Bone Black**_.  Th
 
 # Open Source Projects Used
 
-The current known open source projects to be used are ones already used in assignments: _**Linux, Buildroot**_.
+The current known open source projects to be used are ones already used in assignments: _**Linux custom kernel, Buildroot build system**_.
 
 # Previous Assignment Content
 
