@@ -39,7 +39,7 @@ For the AESD scope of this project, the following activities will be performed (
 For a more detailed outline of the workflow this semester, please refer to our [Schedule Page](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/wiki/Final-Project-Assignment-Schedule-Page).
 
 # Target Build System
-The target build system for this project will be Buildroot.
+The target build system for this project will be _**Buildroot**_.
 
 # Hardware Platform
 The hardware platform to be used will be Beagle Bone Black.  The Linux kernel will be flashed to an SD card after initial testing completed using Qemu.
