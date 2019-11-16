@@ -34,13 +34,6 @@ For the AESD scope of this project, the following activities will be performed (
 
 For a more detailed outline of the workflow this semester, please refer to our [Schedule Page](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/wiki/Final-Project-Assignment-Schedule-Page).
 
-**Please Note:**
-
-This project is essentially an extended version of the Project built in the ECEN 5783 Embedded Interface Design class by [Rushi James Macwan](https://github.com/cu-ecen-5013/final-project-assignment-MacRush7.git). To be specific, 
-
-this project 
-the  purpose of this project is to make a remote security implementation for a plant monitoring and control system.
-
 # Target Build System
 The target build system for this project will be Buildroot.
 
