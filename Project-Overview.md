@@ -1,5 +1,11 @@
 # Overview
 
+**Abstract:**
+
+The proposed final project idea for the ECEN 5013 Advanced Embedded Software Development (AESD) has been built around the simple notion and philosophy of integration of IoT (connected devices) with the cloud across a huge area (i.e. an Industrial Manufacturing Plant). The prime inspiration behind this project is the fact that the end-user has control over the workplace – where critical data (e.g. number of employees working inside the plant at a specified point in time) can be traced. That said, the second inspiration revolves around the very idea that the user has the freedom to monitor and control the plant activities – probably from anywhere across the globe – as long as the user is connected to the internet or has a cellular network. Moreover, the design and objectives of this project are proposed with the premises that the user or the workplace may not have a consistent supply of internet services (assuming that are intermittent service breakdowns). Given that, it is highly critical of the system ends to meet consistently with the persistent data that rests on the cloud and the same for the data image that exists locally. Synchronization primitives in coherent merger with the buildup of cloud networking will allow the user to monitor/control the workplace.
+
+> Please Note: This proposed project spans across three different courses in the ESE program: ECEN 5013-002 Advanced Embedded Software Development, ECEN 5783 Embedded Interface Design and ECEN 5833 Low Power Embedded Design Techniques. Prior permission from the course instructors has been requested before considering an integration of this project outside the scope of ECEN 5013 AESD. A clear work breakdown will be established highlighting the unique contribution made specific to each class and each team member.
+
 This project is framed around the philosophy of providing a remote and secure operational execution for an Industrial Plant Monitoring and Control System. The project revolves around building a custom Linux Kernel with I/O modules that support interactions with the 
 
 **Please Note:**
