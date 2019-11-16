@@ -77,12 +77,14 @@ The relevant application sources will be hosted at [Source Application Repositor
 
 # Group Overview
 
-The project is separated between the two team members listed below.  The project organization and separation of tasks can be found in the schedule page.
+The project is separated between the two team members listed below.  The project organization and separation of tasks can be found on the [Schedule Page](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/wiki/Final-Project-Assignment-Schedule-Page).
+
+In general, from a high-level point of view, both the team members are associated with writing separate device drivers for the sensor modules that will be integrated in this project with the larger picture of the project as provided in the Overview section.
 
 # Team project members:
-Rushi Macwan: RFID Module and Local MySQL Database.
 
-Sarah Stephany: Fingerprint Module and Buzzer.
+Rushi Macwan and Sarah Stephany.
 
-# Schedule Page
-[Schedule Page] (https://github.com/cu-ecen-5013/final-project-assignment-sast7580/wiki/Final-Project-Assignment-Schedule-Page)
+# Schedule Page Link:
+
+[Schedule Page](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/wiki/Final-Project-Assignment-Schedule-Page)
