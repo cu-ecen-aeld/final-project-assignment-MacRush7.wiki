@@ -6,7 +6,7 @@ The proposed final project idea for the ECEN 5013 Advanced Embedded Software Dev
 
 > Please Note: This proposed project spans across three different courses in the ESE program: ECEN 5013-002 Advanced Embedded Software Development, ECEN 5783 Embedded Interface Design and ECEN 5833 Low Power Embedded Design Techniques. Prior permission from the course instructors has been requested before considering an integration of this project outside the scope of ECEN 5013 AESD. A clear work breakdown will be established highlighting the unique contribution made specific to each class and each team member. 
 
-The above abstract has been directly borrowed from the one created for the ECEN 5783 Embedded Interface Design which can be found at this [GitHub Repository](https://github.com/MacRush7/eid-super-project.git).
+> The above abstract has been directly borrowed from the one created for the ECEN 5783 Embedded Interface Design which can be found at this [GitHub Repository](https://github.com/MacRush7/eid-super-project.git).
 
 This project is framed around the philosophy of providing a remote and secure operational execution for an Industrial Plant Monitoring and Control System. The project revolves around building a custom Linux Kernel with I/O modules that support interactions with the 
 
