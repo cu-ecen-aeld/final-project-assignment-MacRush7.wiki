@@ -39,25 +39,38 @@ For the AESD scope of this project, the following activities will be performed (
 For a more detailed outline of the workflow this semester, please refer to our [Schedule Page](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/wiki/Final-Project-Assignment-Schedule-Page).
 
 # Target Build System
+
 The target build system for this project will be _**Buildroot**_.
 
 # Hardware Platform
-The hardware platform to be used will be Beagle Bone Black.  The Linux kernel will be flashed to an SD card after initial testing completed using Qemu.
 
-Two Beagle Bone Black boards will be requested from the department for use in this project.
+The hardware platform to be used in this project is _**Beagle Bone Black**_.  The Linux kernel will be flashed to an SD card after initial testing is completed using QEMU.
+
+**Two Beagle Bone Black boards** are borrowed from the department for use in this class for this project.
 
 # Open Source Projects Used
-The current known open source projects to be used are ones already used in assignments: Linux, Buildroot.
+
+The current known open source projects to be used are ones already used in assignments: _**Linux, Buildroot**_.
 
 # Previous Assignment Content
-The previous assignment content to be utilized in this project will be the aesdchar driver.
+
+The previous assignment content to be mostly utilized in this project will be the _**"aesdchar" device driver**_. Apart from that, all major development can be said to be designed with the same philosophy as the aesdchar device driver.
 
 # New Content
-New content to be covered in this assignment will be fingerprint scanner implementation, RFID scanner implementation, and GSM implementation.  All these items have not been mentioned in class, but will be based off of previous module creation.
 
-!!TODO!! Add in if the project with another course... need the specific portions of the project which will be specific to the AESD course
+New content to be covered in this assignment will be writing device driver modules for the following elements:
 
-# Source Code Organization !!TODO!!
+1. buzzer
+2. Fingerprint sensor
+3. RFID sensor
+4. GSM module
+5. Local database inclusion
+6. Bluetooth interface with a node that connects with cloud
+
+All these items have not been mentioned in class, but will be based off of previous module creation.
+
+# Source Code Organization
+
 The Buildroot Repository will be hosted at [TBD] ApplicationX code will be hosted in in a repository at [TBD].
 
 # Group Overview
