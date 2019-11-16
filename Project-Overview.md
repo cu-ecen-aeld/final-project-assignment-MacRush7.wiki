@@ -83,7 +83,9 @@ In general, from a high-level point of view, both the team members are associate
 
 # Team project members:
 
-Rushi Macwan and Sarah Stephany.
+Rushi Macwan: [RFID Module](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/1) and [Local MySQL Database](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/6).
+
+Sarah Stephany: [Fingerprint Module](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/4) and [Buzzer](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/3).
 
 # Schedule Page Link:
 
