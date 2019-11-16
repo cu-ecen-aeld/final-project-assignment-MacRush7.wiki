@@ -81,12 +81,12 @@ The project is separated between the two team members listed below.  The project
 
 In general, from a high-level point of view, both the team members are associated with writing separate device drivers for the sensor modules that will be integrated in this project with the larger picture of the project as provided in the Overview section.
 
-# Team project members:
+# Team project members
 
 Rushi Macwan: [RFID Module](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/1) and [Local MySQL Database](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/6).
 
 Sarah Stephany: [Fingerprint Module](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/4) and [Buzzer](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/3).
 
-# Schedule Page Link:
+# Schedule Page Link
 
 [Schedule Page](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/wiki/Final-Project-Assignment-Schedule-Page)
