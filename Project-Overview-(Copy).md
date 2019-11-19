@@ -63,13 +63,14 @@ The current known open source projects to be used are ones already used in assig
 Apart from these necessary elements, we are looking forward to utilize, refer and enhance the open-source projects available at the below links:
 
 **Open source project references:**
-| Hardware Interface | Open-source project reference links|
-| ---------------- | -------------      |
-| RFID-BBB     |[Link-1](http://papermint-designs.com/community/node/394) |
-| RFID-BBB     |[Link-2](http://papermint-designs.com/community/node/218) |
-| RFID-BBB     |[Link-3](https://github.com/ondryaso/pi-rc522/blob/master/README.md) |
-| RFID-BBB     |[Link-4](https://github.com/farm2440/rfid) |
-| RFID-BBB     |[Link-5](https://github.com/farm2440/rfid) |
+| Hardware Interface   | Open-source project reference links                                 |
+| -------------------- | ------------------------------------------------------------------- |
+| RFID-BBB             |[Link-1](http://papermint-designs.com/community/node/394)            |
+| RFID-BBB             |[Link-2](http://papermint-designs.com/community/node/218)            |
+| RFID-BBB             |[Link-3](https://github.com/ondryaso/pi-rc522/blob/master/README.md) |
+| RFID-BBB             |[Link-4](https://github.com/farm2440/rfid)                           |
+| RFID-BBB             |[Link-5](https://github.com/farm2440/rfid)                           |
+| -------------------- | ------------------------------------------------------------------- |
 
 _GradingComment: I'm looking for more detail here than "Linux custom kernel" or "Buildroot build system" and looking for the components you are planning to add to your buildroot build.  For instance, it looks like you plan to add the mysql package, so you should list that here.  See related comments below._
 
