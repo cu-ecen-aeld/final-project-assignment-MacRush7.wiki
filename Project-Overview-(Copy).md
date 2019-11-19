@@ -66,10 +66,10 @@ Apart from these necessary elements, we are looking forward to utilize, refer an
 
 | Hardware Interface   | Open-source project reference links                                 |
 | -------------------- | ------------------------------------------------------------------- |
-| BBB - RFID sensor             |[Link-1](http://papermint-designs.com/community/node/394), [Link-2](http://papermint-designs.com/community/node/218), [Link-3](https://github.com/ondryaso/pi-rc522/blob/master/README.md), [Link-4](https://github.com/farm2440/rfid), [Link-5](https://github.com/farm2440/rfid) |
-| RFID - Buzzer             |[Link-1](), [Link-2](), [Link-3](), [Link-4](), [Link-5]() |
-| RFID - Fingerprint sensor             |[Link-1](), [Link-2](), [Link-3](), [Link-4](), [Link-5]() |
-| RFID - GSM module             |[Link-1](), [Link-2](), [Link-3](), [Link-4](), [Link-5]() |
+| BBB - RFID sensor             | References: [1](http://papermint-designs.com/community/node/394), [2](http://papermint-designs.com/community/node/218), [3](https://github.com/ondryaso/pi-rc522/blob/master/README.md), [4](https://github.com/farm2440/rfid), [5](https://github.com/farm2440/rfid) |
+| RFID - Buzzer             | References: [1](), [2](), [3](), [4](), [5]() |
+| RFID - Fingerprint sensor             | References: [1](), [2](), [3](), [4](), [5]() |
+| RFID - GSM module             | References: [1](), [2](), [3](), [4](), [5]() |
 
 
 | Hardware Interface   | Open-source project reference links                                 |
