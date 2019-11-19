@@ -1,4 +1,4 @@
-# BBB - RFID sensor interface information
+# Basic Information
 
 **RFID sensor information:**
 
