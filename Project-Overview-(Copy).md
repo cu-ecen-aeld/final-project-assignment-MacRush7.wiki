@@ -60,11 +60,26 @@ The hardware platform to be used in this project is _**Beagle Bone Black**_.  Th
 
 The current known open source projects to be used are ones already used in assignments: _**Linux custom kernel, Buildroot build system**_.
 
+Apart from these necessary elements, we are looking forward to utilize, refer and enhance the open-source projects available at the below links:
+
+# Project Backlog
+| Hardware Interface | Open-source project reference links|
+| ---------------- | -------------      |
+| Sprint 1     |[Kernel Transfer](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/2) |
+| Sprint 1     |[RFID Module](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/1) |
+| Sprint 1     |[Local MySQL Database Implementation](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/6) |
+| Sprint 1     |[Fingerprint Module](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/4) |
+| Sprint 1     |(https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/3) |
+| Sprint 2     |[GSM Module](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/5) |
+| Sprint 3     |[Project Integration & Testing](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/7) |
+
 _GradingComment: I'm looking for more detail here than "Linux custom kernel" or "Buildroot build system" and looking for the components you are planning to add to your buildroot build.  For instance, it looks like you plan to add the mysql package, so you should list that here.  See related comments below._
 
 # Previous Assignment Content
 
 The previous assignment content to be mostly utilized in this project will be the _**"aesdchar" device driver**_. Apart from that, all major development can be said to be designed with the same philosophy as the aesdchar device driver.
+
+The character driver implemented for the class assignments will be helpful here in understanding the interactions of the hardware device (e.g. a fingerprint sensor) with the system kernel. By that, it is meant that in general, the device will be interacting with the BBB in the user-space and ultimately, the user-space program would interact with the kernel using a device file. This way, we plan on to touch some of the concepts learnt from class assignments and hope to implement it in the final project. With time, this page will change since we are still exploring how different hardware devices can be interfaced with the BBB.
 
 _GradingComment: I don't completely understand how the aesdchar device driver will be used/useful for the purposes described here.  Please see comments below._
 
@@ -78,7 +93,8 @@ New content to be covered in this assignment will be writing device driver modul
 4. GSM module
 5. MySQL local database
 6. Bluetooth interface between BBB and R-Pi (that connects with the cloud)
-   Please Note: Under circumstances where we run short of time for completing the project, we would resort to use a UART connection between the BBB and R-Pi.
+
+Please Note: Under circumstances where we run short of time for completing the project, we would resort to use a UART connection between the BBB and R-Pi.
 
 All these items have not been mentioned in class, but will be based off of previous module creation.
 
