@@ -63,6 +63,17 @@ The current known open source projects to be used are ones already used in assig
 Apart from these necessary elements, we are looking forward to utilize, refer and enhance the open-source projects available at the below links:
 
 **Open source project references:**
+
+| Hardware Interface | Open-source project reference links             |
+| ---------------- | -------------      |
+| Sprint 1     | :heavy_plus_sign:  |
+| Sprint 1     | :heavy_plus_sign:       |
+| Sprint 1     | :x:       |
+| Sprint 1     | :x:                |
+| Sprint 1     | :x:       |
+| Sprint 2     | :x:       |
+| Sprint 3     | :red_circle:       |
+
 | Hardware Interface   | Open-source project reference links                                 |
 | -------------------- | ------------------------------------------------------------------- |
 | RFID-BBB             |[Link-1](http://papermint-designs.com/community/node/394)            |
