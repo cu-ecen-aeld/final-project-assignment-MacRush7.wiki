@@ -70,7 +70,7 @@ Apart from these necessary elements, we are looking forward to utilize, refer an
 | BBB - Fingerprint sensor             | References: [1](), [2](), [3](), [4](), [5]() |  |
 | BBB - RFID sensor             | References: [1](http://papermint-designs.com/community/node/394), [2](http://papermint-designs.com/community/node/218), [3](https://github.com/ondryaso/pi-rc522/blob/master/README.md), [4](https://github.com/farm2440/rfid), [5](https://github.com/farm2440/rfid) |  |
 | BBB - GSM module             | References: [1](), [2](), [3](), [4](), [5]() |  |
-| BBB - MySQL DB             | References: [1](), [2](), [3](), [4](), [5]() |  |
+| BBB - MySQL DB             | References: [1](), [2](), [3](), [4](), [5]() | MySQL Server Package [[Reference]](https://bootlin.com/pub/conferences/2014/elc/petazzoni-buildroot-whats-new/petazzoni-buildroot-whats-new.pdf) |
 | BBB - R-Pi Interface             | References: [1](), [2](), [3](), [4](), [5]() |  |
 
 _GradingComment: I'm looking for more detail here than "Linux custom kernel" or "Buildroot build system" and looking for the components you are planning to add to your buildroot build.  For instance, it looks like you plan to add the mysql package, so you should list that here.  See related comments below._
