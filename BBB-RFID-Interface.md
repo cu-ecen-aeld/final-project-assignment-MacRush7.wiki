@@ -2,7 +2,7 @@
 
 **RFID sensor information:**
 
-Please, visit the RFID sensor link for more information on the exact product technical details. The link will take the viewer to the Amazon webpage where the product details are available at length.
+Please, visit the [RFID sensor](https://www.amazon.com/IZOKEE-RFID-RC522-13-56MHz-Arduino-Raspberry/dp/B076HTH56Q/ref=asc_df_B076HTH56Q/?tag=hyprod-20&linkCode=df0&hvadid=309750549985&hvpos=1o1&hvnetw=g&hvrand=15834435632643179495&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=1014448&hvtargid=pla-564122493348&psc=1) link for more information on the exact product technical details. The link will take the viewer to the Amazon Webpage where the product details are available at length.
 
 **Open-source resources for interfacing the sensor:**
 
