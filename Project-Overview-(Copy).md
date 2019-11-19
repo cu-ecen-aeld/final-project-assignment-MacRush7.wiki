@@ -94,7 +94,7 @@ New content to be covered in this assignment will be writing device driver modul
 5. MySQL local database
 6. Bluetooth interface between BBB and R-Pi (that connects with the cloud)
 
-Please Note: Under circumstances where we run short of time for completing the project, we would resort to use a UART connection between the BBB and R-Pi.
+_**Please Note: Under circumstances where we run short of time for completing the project, we would resort to use a UART connection between the BBB and R-Pi.**_
 
 All these items have not been mentioned in class, but will be based off of previous module creation.
 
