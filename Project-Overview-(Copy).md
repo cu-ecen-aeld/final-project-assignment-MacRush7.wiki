@@ -114,9 +114,11 @@ In general, from a high-level point of view, both the team members are associate
 
 # Team project members
 
-Rushi Macwan: [RFID Module](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/1) and [Local MySQL Database](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/6).
+Rushi Macwan: [RFID sensor](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/1) and [Local MySQL Database](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/6).
 
-Sarah Stephany: [Fingerprint Module](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/4) and [Buzzer](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/3).
+Sarah Stephany: [Fingerprint sensor](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/4) and [Buzzer](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/3).
+
+Combined efforts: [GSM Module](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/5), [BBB - RPi Interface](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/8), [Project Integration & Testing](https://github.com/cu-ecen-5013/final-project-assignment-sast7580/issues/7) 
 
 _GradingComment: Who is responsible for the GSM module and bluetooth interface development work?_
 
