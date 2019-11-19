@@ -72,12 +72,13 @@ _GradingComment: I don't completely understand how the aesdchar device driver wi
 
 New content to be covered in this assignment will be writing device driver modules for the following elements:
 
-1. buzzer
+1. Buzzer
 2. Fingerprint sensor
 3. RFID sensor
 4. GSM module
-5. Local database inclusion
-6. Bluetooth interface with a node that connects with cloud
+5. MySQL local database
+6. Bluetooth interface between BBB and R-Pi (that connects with the cloud)
+   Please Note: Under circumstances where we run short of time for completing the project, we would resort to use a UART connection between the BBB and R-Pi.
 
 All these items have not been mentioned in class, but will be based off of previous module creation.
 
